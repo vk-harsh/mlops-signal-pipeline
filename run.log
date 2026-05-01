@@ -1,0 +1,10 @@
+2026-05-01 13:21:42,707 | INFO | Pipeline kicked off | start_time=2026-05-01T07:51:42.707418+00:00 | input=data.csv | config=config.yaml
+2026-05-01 13:21:42,707 | INFO | Loading config from: config.yaml
+2026-05-01 13:21:42,708 | INFO | Config loaded - seed=42, window=5, version=v1
+2026-05-01 13:21:42,709 | INFO | Loading dataset from: data.csv
+2026-05-01 13:21:42,721 | INFO | Rows loaded: 10000
+2026-05-01 13:21:42,723 | INFO | Rolling mean computed | window=5 | total_rows=10000 | valid_rows=9996 | NaN_rows=4 (first 4 rows excluded from signal)
+2026-05-01 13:21:42,726 | INFO | Signal generation complete
+2026-05-01 13:21:42,726 | INFO | Pipeline results | signal_rate=0.4991 | rows_processed=10000 | latency_ms=20 | seed=42 | version=v1 | status=success
+2026-05-01 13:21:42,727 | INFO | Job completed successfully
+2026-05-01 13:21:42,727 | INFO | Job ended at 2026-05-01T07:51:42.727800+00:00
